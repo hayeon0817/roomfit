@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 270" fill="none">
+  <defs>
+    <linearGradient id="beanBeige" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6EFE6"/>
+      <stop offset="55%" stop-color="#E4D6C4"/>
+      <stop offset="100%" stop-color="#C9B79F"/>
+    </linearGradient>
+    <linearGradient id="beanShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7C7B2"/>
+      <stop offset="100%" stop-color="#B6A28A"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="155" cy="252" rx="126" ry="14" fill="#191F28" opacity="0.16"/>
+
+  <!-- Soft pear-shaped cozy boucle beanbag -->
+  <path d="M116 20 C168 14 218 52 246 112 C274 172 282 224 236 244 C190 262 96 262 52 240 C14 220 24 156 52 104 C74 62 84 24 116 20 Z" fill="url(#beanBeige)"/>
+
+  <!-- Plush seat contour depression -->
+  <path d="M62 154 C96 130 176 134 224 166 C206 196 122 204 72 184 Z" fill="url(#beanShade)" opacity="0.55"/>
+
+  <!-- Vertical tailored seam stitching -->
+  <path d="M126 24 C104 92 100 170 116 250" stroke="#C5B29A" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+  <path d="M168 28 C196 96 208 168 198 248" stroke="#C5B29A" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+
+  <!-- Top fabric carry loop -->
+  <path d="M122 22 C126 8 148 8 152 22" stroke="#C9B79F" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>

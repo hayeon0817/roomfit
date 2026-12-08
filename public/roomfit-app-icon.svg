@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgBlue" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E7CF6"/>
+      <stop offset="52%" stop-color="#69A7FF"/>
+      <stop offset="100%" stop-color="#DCE9FC"/>
+    </linearGradient>
+    <linearGradient id="bgMist" x1="160" y1="220" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F9FE"/>
+      <stop offset="100%" stop-color="#DCE6F7"/>
+    </linearGradient>
+    <linearGradient id="outerGlass" x1="64" y1="64" x2="448" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="innerGlass" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.74"/>
+      <stop offset="55%" stop-color="#F2F7FF" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.64"/>
+    </linearGradient>
+    <linearGradient id="rfBlue" x1="8" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D63F0"/>
+      <stop offset="100%" stop-color="#3B8BFF"/>
+    </linearGradient>
+    <linearGradient id="rfFit" x1="31" y1="30" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00C9B7"/>
+      <stop offset="100%" stop-color="#279AF8"/>
+    </linearGradient>
+    <clipPath id="appClip">
+      <rect width="512" height="512" rx="118"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#appClip)">
+    <rect width="512" height="512" fill="url(#bgBlue)"/>
+    <path d="M-20 356 L532 178 L532 532 L-20 532 Z" fill="url(#bgMist)" opacity="0.88"/>
+
+    <!-- Borderless Outer & Inner Translucent Glass Squircles -->
+    <rect x="64" y="64" width="384" height="384" rx="108" fill="url(#outerGlass)"/>
+    <rect x="122" y="122" width="268" height="268" rx="76" fill="url(#innerGlass)"/>
+
+    <!-- Bold Geometric House + Modular Fit Symbol -->
+    <g transform="translate(152, 152) scale(3.25)">
+      <path d="M28.4 9.2C30.5 7.5 33.5 7.5 35.6 9.2L53.8 23.7C55.2 24.8 56 26.5 56 28.3V30.4C56 32.1 54.6 33.5 52.9 33.5H31.5C29.3 33.5 27.5 35.3 27.5 37.5V52.8C27.5 54.6 26.1 56 24.3 56H14.2C10.8 56 8 53.2 8 49.8V28.3C8 26.5 8.8 24.8 10.2 23.7L28.4 9.2Z" fill="url(#rfBlue)"/>
+      <rect x="33.5" y="39.5" width="22.5" height="16.5" rx="5.5" fill="url(#rfFit)"/>
+    </g>
+  </g>
+</svg>

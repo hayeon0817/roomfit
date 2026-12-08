@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" fill="none">
+  <defs>
+    <linearGradient id="whiteTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAECEF"/>
+    </linearGradient>
+    <linearGradient id="steelLeg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8CFD6"/>
+      <stop offset="50%" stop-color="#F2F4F6"/>
+      <stop offset="100%" stop-color="#9AA3AD"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floor shadow -->
+  <ellipse cx="130" cy="204" rx="88" ry="11" fill="#191F28" opacity="0.14"/>
+
+  <!-- Chrome tubular C-frame legs -->
+  <path d="M52 68 V192 Q52 200 62 200 H198 Q208 200 208 192 V68" stroke="url(#steelLeg)" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M74 62 V182 Q74 188 82 188 H178 Q186 188 186 182 V62" stroke="#B0B8C1" stroke-width="6" fill="none"/>
+
+  <!-- Mid-century matte white tray top -->
+  <ellipse cx="130" cy="64" rx="112" ry="34" fill="#D5DBE2"/>
+  <ellipse cx="130" cy="54" rx="112" ry="34" fill="url(#whiteTop)"/>
+  <ellipse cx="130" cy="53" rx="102" ry="28" stroke="#E5E8EB" stroke-width="2" fill="none"/>
+
+  <!-- Minimalist stacked manga + glasses on table -->
+  <g transform="translate(88, 36)">
+    <rect x="0" y="8" width="54" height="14" rx="2" fill="#3182F6"/>
+    <rect x="4" y="0" width="50" height="10" rx="2" fill="#FFFDF8" stroke="#E5E8EB"/>
+  </g>
+</svg>

@@ -1,0 +1,415 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand */
+  --color-primary: #3182F6;
+  --color-primary-hover: #1B64DA;
+  --color-primary-soft: #E8F3FF;
+
+  /* Background & Surface */
+  --color-bg-canvas: #F2F4F6;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-subtle: #F9FAFB;
+
+  /* Text */
+  --color-text-primary: #191F28;
+  --color-text-secondary: #4E5968;
+  --color-text-tertiary: #8B95A1;
+  --color-text-disabled: #B0B8C1;
+
+  /* Semantic */
+  --color-success: #03B26C;
+  --color-success-soft: #E6F8F0;
+  --color-warning: #FF9800;
+  --color-warning-soft: #FFF4E5;
+  --color-danger: #F04452;
+  --color-danger-soft: #FFEBEE;
+
+  /* Border & Divider */
+  --color-divider: #E5E8EB;
+
+  /* Radius */
+  --radius-card: 22px;
+  --radius-sheet: 24px;
+  --radius-button: 16px;
+  --radius-input: 14px;
+  --radius-chip: 9999px;
+
+  /* Shadow */
+  --shadow-floating: 0 8px 24px rgba(25, 31, 40, 0.08);
+}
+
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --color-toss-blue: #3182F6;
+  --color-toss-blue-dark: #1B64DA;
+  --color-toss-blue-soft: #E8F3FF;
+  --color-toss-bg: #F2F4F6;
+  --color-toss-surface: #FFFFFF;
+  --color-toss-subtle: #F9FAFB;
+  --color-toss-ink: #191F28;
+  --color-toss-sub: #4E5968;
+  --color-toss-muted: #8B95A1;
+  --color-toss-disabled: #B0B8C1;
+  --color-toss-divider: #E5E8EB;
+  --color-toss-green: #03B26C;
+  --color-toss-green-soft: #E6F8F0;
+  --color-toss-orange: #FF9800;
+  --color-toss-orange-soft: #FFF4E5;
+  --color-toss-red: #F04452;
+  --color-toss-red-soft: #FFEBEE;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  color: var(--color-text-primary);
+  overscroll-behavior: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbar for clean Toss-style horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Toss-style range slider */
+input[type='range'].toss-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].toss-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2.5px solid #3182F6;
+  box-shadow: 0 2px 8px rgba(25, 31, 40, 0.16);
+  transition: transform 150ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+input[type='range'].toss-slider::-webkit-slider-thumb:active {
+  transform: scale(1.15);
+}
+
+input[type='range'].toss-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2.5px solid #3182F6;
+  box-shadow: 0 2px 8px rgba(25, 31, 40, 0.16);
+}
+
+/* Screen & micro-interaction animations */
+@keyframes screenSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes screenSlideBack {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes springPop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.76);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-screen-in {
+  animation: screenSlideIn 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-screen-back {
+  animation: screenSlideBack 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-spring-pop {
+  animation: springPop 320ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #F2F4F6 25%, #E5E8EB 50%, #F2F4F6 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+
+/* Full-bleed Brand Splash Logo Animations */
+@keyframes splashLogoPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.55) translateY(14px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.06) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes splashRipple {
+  0% {
+    opacity: 0.45;
+    transform: scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.15);
+  }
+}
+
+@keyframes splashStrokeDraw {
+  from {
+    stroke-dashoffset: 160;
+    opacity: 0.2;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes splashSparkleTwinkle {
+  0% {
+    opacity: 0;
+    transform: scale(0) rotate(-45deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.18) rotate(8deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes splashWordmarkUp {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+    letter-spacing: 0.04em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: -0.03em;
+  }
+}
+
+@keyframes splashFadeOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+}
+
+.animate-splash-logo {
+  animation: splashLogoPop 620ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.animate-splash-ripple {
+  animation: splashRipple 1350ms cubic-bezier(0.16, 1, 0.3, 1) 180ms forwards;
+}
+
+.animate-splash-draw {
+  stroke-dasharray: 160;
+  stroke-dashoffset: 160;
+  animation: splashStrokeDraw 760ms cubic-bezier(0.22, 1, 0.36, 1) 180ms forwards;
+}
+
+.animate-splash-sparkle {
+  transform-origin: center;
+  opacity: 0;
+  animation: splashSparkleTwinkle 580ms cubic-bezier(0.34, 1.56, 0.64, 1) 480ms forwards;
+}
+
+.animate-splash-wordmark {
+  opacity: 0;
+  animation: splashWordmarkUp 540ms cubic-bezier(0.22, 1, 0.36, 1) 420ms forwards;
+}
+
+.animate-splash-exit {
+  animation: splashFadeOut 320ms ease-in forwards;
+}
+
+/* RoomFit Double-Glass & Interlocking Fit Snap Animations */
+@keyframes rfGlassOuterIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes rfGlassInnerIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.76) translateY(8px);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.03) translateY(-1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes rfRoomSlide {
+  0% {
+    opacity: 0;
+    transform: translate(-4px, -4px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@keyframes rfFitSnap {
+  0% {
+    opacity: 0;
+    transform: translate(11px, 11px) scale(0.78);
+  }
+  65% {
+    opacity: 1;
+    transform: translate(-1.5px, -1.5px) scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+.animate-splash-glass-outer {
+  animation: rfGlassOuterIn 700ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-splash-glass-inner {
+  animation: rfGlassInnerIn 650ms cubic-bezier(0.34, 1.56, 0.64, 1) 120ms both;
+}
+
+.animate-rf-room {
+  transform-origin: center;
+  animation: rfRoomSlide 520ms cubic-bezier(0.22, 1, 0.36, 1) 240ms both;
+}
+
+.animate-rf-fit-block {
+  transform-origin: 40px 47px;
+  animation: rfFitSnap 620ms cubic-bezier(0.34, 1.56, 0.64, 1) 460ms both;
+}
+
+@keyframes splashFurniturePop {
+  0% {
+    opacity: 0;
+    transform: scale(0.62) translateY(10px) rotate(-6deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.06) translateY(-2px) rotate(1.5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0) rotate(0deg);
+  }
+}
+
+.animate-splash-furniture-pop {
+  animation: splashFurniturePop 460ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes splashMorphIn {
+  0% {
+    opacity: 0;
+    transform: scaleX(0.75) scaleY(0.88);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1) scaleY(1);
+  }
+}
+
+@keyframes splashFinalLockup {
+  0% {
+    opacity: 0;
+    transform: scale(0.88) translateY(10px);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.02) translateY(-1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-splash-morph-in {
+  animation: splashMorphIn 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-splash-final-lockup {
+  animation: splashFinalLockup 520ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}

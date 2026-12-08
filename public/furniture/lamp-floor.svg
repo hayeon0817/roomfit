@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 420" fill="none">
+  <defs>
+    <radialGradient id="lampGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFF5D6" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#F6D58E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#E8B862" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shadeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF4E6"/>
+      <stop offset="60%" stop-color="#F3E5C3"/>
+      <stop offset="100%" stop-color="#E7CE99"/>
+    </linearGradient>
+    <linearGradient id="brassPole" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B08D57"/>
+      <stop offset="50%" stop-color="#DEC08A"/>
+      <stop offset="100%" stop-color="#8F6E3D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient warm light halo -->
+  <circle cx="90" cy="76" r="72" fill="url(#lampGlow)"/>
+
+  <!-- Heavy matte brass round floor base -->
+  <ellipse cx="90" cy="404" rx="46" ry="11" fill="#191F28" opacity="0.20"/>
+  <ellipse cx="90" cy="400" rx="42" ry="9" fill="#8C6D3E"/>
+  <ellipse cx="90" cy="396" rx="42" ry="9" fill="#C9A86E"/>
+  <ellipse cx="90" cy="395" rx="34" ry="6" fill="#DEC18C" opacity="0.7"/>
+
+  <!-- Slender brass stand pole -->
+  <rect x="86" y="106" width="8" height="292" rx="3" fill="url(#brassPole)"/>
+
+  <!-- Minimalist pleated linen drum shade -->
+  <path d="M44 40 L136 40 L152 114 L28 114 Z" fill="url(#shadeGrad)"/>
+  <ellipse cx="90" cy="40" rx="46" ry="7" fill="#E6DAC2"/>
+  <ellipse cx="90" cy="114" rx="62" ry="9" fill="#FFE7AE"/>
+  <!-- Soft fabric pleats -->
+  <g stroke="#D9C398" stroke-width="1.4" opacity="0.55">
+    <line x1="60" y1="42" x2="50" y2="112"/>
+    <line x1="76" y1="42" x2="72" y2="113"/>
+    <line x1="90" y1="42" x2="90" y2="114"/>
+    <line x1="104" y1="42" x2="108" y2="113"/>
+    <line x1="120" y1="42" x2="130" y2="112"/>
+  </g>
+</svg>

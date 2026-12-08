@@ -1,0 +1,17 @@
+{
+  "name": "roomfit — 공간 기반 AI 인테리어",
+  "short_name": "roomfit",
+  "description": "내 공간 사진 위에 실제 판매 가구를 2D·3D로 배치하고 한 번에 결제하는 AI 인테리어 앱",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#3182F6",
+  "theme_color": "#3182F6",
+  "icons": [
+    {
+      "src": "/roomfit-app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

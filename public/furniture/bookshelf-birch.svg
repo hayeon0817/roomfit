@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 412" fill="none">
+  <defs>
+    <linearGradient id="birchFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2E4CE"/>
+      <stop offset="55%" stop-color="#E5D1B3"/>
+      <stop offset="100%" stop-color="#D4BC98"/>
+    </linearGradient>
+    <linearGradient id="birchInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B9A282"/>
+      <stop offset="100%" stop-color="#D2BC9E"/>
+    </linearGradient>
+    <linearGradient id="slidePanel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F7ECDA"/>
+      <stop offset="100%" stop-color="#E5D0B1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Birch Outer Frame -->
+  <polygon points="16,10 404,10 414,20 6,20" fill="#FAF1E3"/>
+  <rect x="6" y="20" width="408" height="386" rx="5" fill="url(#birchFrame)"/>
+  <rect x="406" y="20" width="8" height="386" rx="2" fill="#BEA37E"/>
+
+  <!-- Left & Right Back Cavities (3 Tiers) -->
+  <g fill="url(#birchInner)">
+    <rect x="22" y="36" width="182" height="106" rx="2"/>
+    <rect x="216" y="36" width="182" height="106" rx="2"/>
+    <rect x="22" y="156" width="182" height="106" rx="2"/>
+    <rect x="216" y="156" width="182" height="106" rx="2"/>
+    <rect x="22" y="276" width="182" height="106" rx="2"/>
+    <rect x="216" y="276" width="182" height="106" rx="2"/>
+  </g>
+
+  <!-- Back row manga books (Right side visible) -->
+  <g>
+    <rect x="224" y="58" width="14" height="84" rx="1" fill="#F8F9FA"/>
+    <rect x="239" y="58" width="14" height="84" rx="1" fill="#E9ECEF"/>
+    <rect x="254" y="56" width="15" height="86" rx="1" fill="#3182F6"/>
+    <rect x="270" y="58" width="14" height="84" rx="1" fill="#1D3557"/>
+    <rect x="285" y="60" width="14" height="82" rx="1" fill="#F4A261"/>
+    <rect x="300" y="58" width="15" height="84" rx="1" fill="#E76F51"/>
+    <rect x="316" y="60" width="14" height="82" rx="1" fill="#2A9D8F"/>
+    <rect x="331" y="56" width="15" height="86" rx="1" fill="#E9C46A"/>
+    <rect x="347" y="58" width="14" height="84" rx="1" fill="#FFFFFF"/>
+    <rect x="362" y="60" width="14" height="82" rx="1" fill="#457B9D"/>
+    <rect x="377" y="60" width="15" height="82" rx="1" fill="#264653"/>
+
+    <rect x="224" y="178" width="15" height="84" rx="1" fill="#FFFDF8"/>
+    <rect x="240" y="178" width="15" height="84" rx="1" fill="#FFFDF8"/>
+    <rect x="256" y="178" width="15" height="84" rx="1" fill="#F6F2E9"/>
+    <rect x="272" y="178" width="15" height="84" rx="1" fill="#F6F2E9"/>
+    <rect x="288" y="176" width="15" height="86" rx="1" fill="#52796F"/>
+    <rect x="304" y="176" width="15" height="86" rx="1" fill="#354F52"/>
+    <rect x="320" y="180" width="14" height="82" rx="1" fill="#D4A373"/>
+    <rect x="335" y="180" width="14" height="82" rx="1" fill="#BC6C25"/>
+    <rect x="350" y="178" width="15" height="84" rx="1" fill="#E63946"/>
+    <rect x="366" y="178" width="15" height="84" rx="1" fill="#F1FAEE"/>
+
+    <rect x="226" y="304" width="76" height="78" rx="6" fill="#EFE7DA"/>
+    <rect x="252" y="322" width="24" height="7" rx="3.5" fill="#A6947C"/>
+    <rect x="312" y="304" width="78" height="78" rx="6" fill="#EFE7DA"/>
+    <rect x="339" y="322" width="24" height="7" rx="3.5" fill="#A6947C"/>
+  </g>
+
+  <!-- Sliding Front Bookcase Unit (Left side, elevated with drop shadow) -->
+  <g>
+    <!-- Cast shadow onto back unit -->
+    <rect x="198" y="28" width="14" height="364" fill="#000000" opacity="0.16"/>
+    <!-- Sliding frame -->
+    <rect x="16" y="26" width="184" height="368" rx="3" fill="url(#slidePanel)" stroke="#C9B08D" stroke-width="2"/>
+    <!-- Sliding shelves -->
+    <rect x="28" y="40" width="160" height="102" rx="1.5" fill="#C7B293"/>
+    <rect x="28" y="156" width="160" height="102" rx="1.5" fill="#C7B293"/>
+    <rect x="28" y="272" width="160" height="102" rx="1.5" fill="#C7B293"/>
+
+    <!-- Books inside sliding unit -->
+    <rect x="34" y="60" width="13" height="82" rx="1" fill="#FFFDF7"/>
+    <rect x="34" y="72" width="13" height="12" fill="#E63946"/>
+    <rect x="48" y="60" width="13" height="82" rx="1" fill="#FFFDF7"/>
+    <rect x="48" y="72" width="13" height="12" fill="#E63946"/>
+    <rect x="62" y="60" width="13" height="82" rx="1" fill="#FFFDF7"/>
+    <rect x="62" y="72" width="13" height="12" fill="#E63946"/>
+    <rect x="76" y="60" width="13" height="82" rx="1" fill="#FFFDF7"/>
+    <rect x="76" y="72" width="13" height="12" fill="#E63946"/>
+    <rect x="90" y="62" width="14" height="80" rx="1" fill="#2A9D8F"/>
+    <rect x="105" y="62" width="14" height="80" rx="1" fill="#264653"/>
+    <rect x="120" y="58" width="15" height="84" rx="1" fill="#E9C46A"/>
+    <rect x="136" y="62" width="14" height="80" rx="1" fill="#F4A261"/>
+    <rect x="151" y="60" width="15" height="82" rx="1" fill="#457B9D"/>
+    <rect x="167" y="64" width="14" height="78" rx="1" fill="#FAF3E0"/>
+
+    <rect x="34" y="176" width="14" height="82" rx="1" fill="#1D3557"/>
+    <rect x="49" y="176" width="14" height="82" rx="1" fill="#457B9D"/>
+    <rect x="64" y="178" width="14" height="80" rx="1" fill="#A8DADC"/>
+    <rect x="79" y="176" width="14" height="82" rx="1" fill="#F1FAEE"/>
+    <rect x="94" y="176" width="14" height="82" rx="1" fill="#E63946"/>
+    <rect x="109" y="178" width="14" height="80" rx="1" fill="#2B2D42"/>
+    <rect x="124" y="174" width="15" height="84" rx="1" fill="#EDF2F4"/>
+    <rect x="140" y="178" width="14" height="80" rx="1" fill="#8D99AE"/>
+    <rect x="155" y="176" width="14" height="82" rx="1" fill="#EF233C"/>
+    <rect x="170" y="178" width="13" height="80" rx="1" fill="#D90429"/>
+
+    <rect x="34" y="294" width="15" height="80" rx="1" fill="#6B705C"/>
+    <rect x="50" y="294" width="15" height="80" rx="1" fill="#A5A58D"/>
+    <rect x="66" y="292" width="15" height="82" rx="1" fill="#B7B7A4"/>
+    <rect x="82" y="296" width="15" height="78" rx="1" fill="#DDBEA9"/>
+    <rect x="98" y="294" width="15" height="80" rx="1" fill="#CB997E"/>
+    <rect x="114" y="292" width="16" height="82" rx="1" fill="#FFE8D6"/>
+    <rect x="131" y="296" width="15" height="78" rx="1" fill="#3D405B"/>
+    <rect x="147" y="294" width="15" height="80" rx="1" fill="#81B29A"/>
+    <rect x="163" y="296" width="18" height="78" rx="1" fill="#F2CC8F"/>
+  </g>
+
+  <!-- Sliding bottom rail track -->
+  <rect x="14" y="394" width="392" height="5" rx="2" fill="#B39B7A"/>
+</svg>

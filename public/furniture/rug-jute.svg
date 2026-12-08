@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 164" fill="none">
+  <defs>
+    <linearGradient id="juteGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFC49D"/>
+      <stop offset="60%" stop-color="#CEAD81"/>
+      <stop offset="100%" stop-color="#B99464"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="230" cy="86" rx="216" ry="68" fill="#191F28" opacity="0.12"/>
+  <ellipse cx="230" cy="82" rx="214" ry="66" fill="#AC8556"/>
+  <ellipse cx="230" cy="78" rx="212" ry="64" fill="url(#juteGrad)"/>
+
+  <!-- Braided concentric natural jute rings -->
+  <g stroke="#A67E4F" stroke-opacity="0.4" stroke-width="2.5" fill="none">
+    <ellipse cx="230" cy="78" rx="188" ry="56"/>
+    <ellipse cx="230" cy="78" rx="160" ry="47"/>
+    <ellipse cx="230" cy="78" rx="132" ry="38"/>
+    <ellipse cx="230" cy="78" rx="104" ry="30"/>
+    <ellipse cx="230" cy="78" rx="74" ry="21"/>
+    <ellipse cx="230" cy="78" rx="44" ry="12"/>
+  </g>
+  <ellipse cx="230" cy="78" rx="200" ry="60" stroke="#F4E2C6" stroke-opacity="0.5" stroke-width="2" fill="none"/>
+</svg>

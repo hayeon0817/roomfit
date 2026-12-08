@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180" fill="none">
+  <defs>
+    <linearGradient id="rugSurface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="55%" stop-color="#EFE7DA"/>
+      <stop offset="100%" stop-color="#E4D9C7"/>
+    </linearGradient>
+    <linearGradient id="rugBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D7C9B4"/>
+      <stop offset="50%" stop-color="#E7DDCE"/>
+      <stop offset="100%" stop-color="#CFC0A9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft floor contact shadow -->
+  <polygon points="84,18 436,18 506,166 14,166" fill="#191F28" opacity="0.10"/>
+
+  <!-- Angled perspective rug thickness edge -->
+  <polygon points="82,14 438,14 504,160 16,160" fill="url(#rugBorder)"/>
+
+  <!-- Main woven cream surface -->
+  <polygon points="84,10 436,10 500,152 20,152" fill="url(#rugSurface)"/>
+
+  <!-- Subtle minimalist Nordic geometric line weave -->
+  <g stroke="#D9CCB7" stroke-width="1.5" opacity="0.7">
+    <line x1="94" y1="30" x2="426" y2="30"/>
+    <line x1="78" y1="58" x2="442" y2="58"/>
+    <line x1="60" y1="90" x2="460" y2="90"/>
+    <line x1="40" y1="124" x2="480" y2="124"/>
+    <line x1="158" y1="12" x2="120" y2="150"/>
+    <line x1="260" y1="12" x2="260" y2="150"/>
+    <line x1="362" y1="12" x2="400" y2="150"/>
+  </g>
+
+  <!-- Soft inner stitched edge -->
+  <polygon points="94,18 426,18 486,144 34,144" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+</svg>

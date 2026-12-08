@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 195" fill="none">
+  <defs>
+    <linearGradient id="tableTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFB98C"/>
+      <stop offset="45%" stop-color="#C89864"/>
+      <stop offset="100%" stop-color="#AC7A48"/>
+    </linearGradient>
+    <linearGradient id="tableEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9A6B3E"/>
+      <stop offset="50%" stop-color="#B98755"/>
+      <stop offset="100%" stop-color="#875A31"/>
+    </linearGradient>
+    <linearGradient id="legWood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B58352"/>
+      <stop offset="100%" stop-color="#8A5E36"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle ground shadow -->
+  <ellipse cx="180" cy="176" rx="142" ry="15" fill="#191F28" opacity="0.14"/>
+
+  <!-- Back two angled wooden legs -->
+  <polygon points="108,82 122,82 100,158 88,158" fill="#8B6038"/>
+  <polygon points="238,82 252,82 272,158 260,158" fill="#8B6038"/>
+
+  <!-- Front two tapered wooden legs -->
+  <polygon points="74,88 92,88 64,178 49,178" fill="url(#legWood)"/>
+  <polygon points="268,88 286,88 311,178 296,178" fill="url(#legWood)"/>
+
+  <!-- Tabletop bevel underside thickness -->
+  <ellipse cx="180" cy="70" rx="164" ry="52" fill="url(#tableEdge)"/>
+
+  <!-- Tabletop upper surface -->
+  <ellipse cx="180" cy="58" rx="164" ry="52" fill="url(#tableTop)"/>
+
+  <!-- Subtle wood grain rings & specular sheen -->
+  <ellipse cx="180" cy="56" rx="154" ry="46" stroke="#F1D5B1" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M56 54 Q180 34 304 54" stroke="#9D6F42" stroke-opacity="0.22" stroke-width="2" fill="none"/>
+  <path d="M74 68 Q180 54 286 68" stroke="#9D6F42" stroke-opacity="0.18" stroke-width="2" fill="none"/>
+
+  <!-- Cozy ceramic mug accent on tabletop -->
+  <g transform="translate(212, 34)">
+    <ellipse cx="14" cy="24" rx="13" ry="5" fill="#7D542E" opacity="0.3"/>
+    <rect x="4" y="4" width="20" height="20" rx="4" fill="#FAF8F4"/>
+    <path d="M24 8 C30 8 30 19 24 19" stroke="#FAF8F4" stroke-width="3" fill="none"/>
+    <ellipse cx="14" cy="5" rx="10" ry="3.2" fill="#7D5A3C"/>
+  </g>
+</svg>
